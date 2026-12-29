@@ -20,9 +20,9 @@ Before moving deeper into data engineering and WFM, I spent 5+ years shipping pr
 | **wfm-lakehouse-mvp** | DuckDB · dbt · Airflow 3 · MinIO · PyArrow · Streamlit | Local WFM schedule-adherence lakehouse with dead-letter-queue quarantine, SCD2 history, and site-local analytics marts. | [Repo](https://github.com/sweetpotatoX/wfm-lakehouse-mvp) · [Live](https://wfm-lakehouse-mvp-kbagyzdwxkjjzagjjcyukv.streamlit.app/) |
 | **egyptecon_dashboard** | Python · Plotly Dash · Docker | Tracks Egypt's economic indicators near real-time: USD/EGP (1-min updates), live EGX30 index, GDP/inflation series, and PDF export. | [Repo](https://github.com/sweetpotatoX/egyptecon_dashboard) · [Live](https://egyptecon.abdelrahmanbahaa.me) |
 | **churn-cohort-retention-dashboard** | Python · GitHub Actions CI · Excel | Test-driven analytics pipeline turning raw retail transactions into cohort retention and revenue-leakage dashboards with automated CI. | [Repo](https://github.com/sweetpotatoX/churn-cohort-retention-dashboard) |
-| **innov8_task** | Laravel 11 · React (Vite) · MySQL · Redis · Nginx | Multi-warehouse inventory reservation engine with DB-level idempotency, append-only ledger, atomic stock locks, and duplicate-webhook safety. | [Repo](https://github.com/sweetpotatoX/innov8_task) |
-| **Final_ONE** | JavaScript | Real-time collaborative whiteboard with drawing, shape, and text tools, image handling, role-based auth, and saved boards. | [Repo](https://github.com/sweetpotatoX/Final_ONE) |
-| **problem-solving_leetcode** | C++ | Curated LeetCode and competitive programming solutions organized by difficulty and algorithmic technique (250+ problems solved). | [Repo](https://github.com/sweetpotatoX/problem-solving_leetcode) |
+| **inventory-reservation-engine** | Laravel 11 · React (Vite) · MySQL · Redis · Nginx | Multi-warehouse inventory reservation engine with DB-level idempotency, append-only ledger, atomic stock locks, and duplicate-webhook safety. | [Repo](https://github.com/sweetpotatoX/inventory-reservation-engine) |
+| **realtime-collaborative-whiteboard** | JavaScript | Real-time collaborative whiteboard with drawing, shape, and text tools, image handling, role-based auth, and saved boards. | [Repo](https://github.com/sweetpotatoX/realtime-collaborative-whiteboard) |
+| **leetcode-cpp-solutions** | C++ | Curated LeetCode and competitive programming solutions organized by difficulty and algorithmic technique (250+ problems solved). | [Repo](https://github.com/sweetpotatoX/leetcode-cpp-solutions) |
 
 ---
 
